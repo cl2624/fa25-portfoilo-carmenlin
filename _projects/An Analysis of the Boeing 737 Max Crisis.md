@@ -1,10 +1,11 @@
-placeholders since they were not provided.
+
 ---
 layout: project
 title: Engineering Ethics
 description: An Analysis of the Boeing 737 MAX Crisis
 technologies: [Engineering Ethics]
 image: /assets/images/boeing_737_max.jpg
+
 ---
 
 The Boeing 737 MAX crisis raises important questions about the relationship between engineering, business, and ethics. Through an examination of the decisions surrounding the aircraft's development and certification, this essay explores the ethical challenges engineers face when balancing commercial demands with their responsibility to protect public safety.
