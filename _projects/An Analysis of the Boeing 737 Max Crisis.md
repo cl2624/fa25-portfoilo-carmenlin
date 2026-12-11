@@ -1,5 +1,5 @@
-
 ---
+
 layout: project
 title: Engineering Ethics
 description: An Analysis of the Boeing 737 MAX Crisis
