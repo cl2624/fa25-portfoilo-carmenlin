@@ -14,21 +14,17 @@ As part of MAE 4272: Fluids and Heat Transfer Laboratory at Cornell University, 
 
 Our team evaluated several airfoil profiles based on their lift-to-drag characteristics and selected the HAM-STD HS1-708 cambered airfoil. To maximize lift generation, we designed an untapered blade with the largest allowable planform area and incorporated a spanwise twist to maintain a target angle of attack of 6°. We developed a MATLAB model to estimate aerodynamic forces, torque, and bending stress before translating our design into a CAD model for manufacturing.
 
-<p align="center">
-  <img src="/assets/images/blade_cad.png" width="70%">
-  <br>
-  <em>Figure 1. Final CAD model of the wind turbine blade.</em>
-</p>
+![Final CAD Model]({{ "/assets/images/blade_cad.png" | relative_url }}){: style="width:100%;"} <br>
+<p><em>Figure 1. Final wind turbine blade CAD model showing the untapered geometry and spanwise twist.</em></p> <br>
+<br>
 
 ## Experimental Testing and Results
 
 We conducted wind tunnel testing at three wind speeds, using LabVIEW to collect wind velocity, rotational speed, torque, and power data. Our blade generated approximately 1.2 W at 4 m/s and reached the experimental power limit of 2 W at 5 m/s. Compared with the benchmark's maximum output of 0.38 W at 4.6 m/s, our design generated approximately 216% more power despite operating at a lower wind speed. However, testing also revealed limited performance at low wind speeds.
 
-<p align="center">
-  <img src="/assets/images/blade_power_curves.png" width="90%">
-  <br>
-  <em>Figure 2. Experimental power curves compared with Blade 7.</em>
-</p>
+![Experimental Power Curves]({{ "/assets/images/blade_power_curves.png" | relative_url }}){: style="width:100%;"} <br>
+<p><em>Figure 2. Experimental power output as a function of rotational speed at various wind speeds compared with Blade 7.</em></p> <br>
+<br>
 
 ## Personal Contribution and Engineering Takeaways
 
