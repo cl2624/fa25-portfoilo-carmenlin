@@ -28,6 +28,12 @@ We conducted wind tunnel testing at three wind speeds, using LabVIEW to collect 
 
 Throughout this project, I collaborated with my team on design development, engineering analysis, and experimental evaluation. One of the most valuable lessons came from an unexpected fracture at the blade root during assembly. Although the blade was successfully repaired and remained intact throughout testing, the failure reinforced the importance of accounting for stress concentrations and structural loads throughout a component's entire lifecycle, including manufacturing, assembly, and operation.
 
+Below is our final report:
+
+<br>
+<embed src="{{ '/assets/MAE 4272 Final Report.pdf' | relative_url }}" type="application/pdf" width="100%" height="600px" />
+<br>
+
 ## Team Members
 
 Carmen Lin, Lindsey McBride, Alexa Rosano, Yuxin Wang
