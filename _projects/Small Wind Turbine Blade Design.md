@@ -25,7 +25,7 @@ Our team selected the HAM-STD HS1-708 cambered airfoil for its favorable lift-to
 We conducted wind tunnel testing at three wind speeds, using LabVIEW to collect wind velocity, rotational speed, torque, and power data. Our blade generated approximately 1.2 W at 4 m/s and reached the experimental power limit of 2 W at 5 m/s. Compared with the benchmark's maximum output of 0.38 W at 4.6 m/s, our design generated approximately 216% more power despite operating at a lower wind speed. Limited performance at low wind speeds was expected, as our design prioritized higher operating speeds. Additionally, the experimental power curves differed from the benchmark's characteristic rounded shape. This difference may be attributed to the limited testing range and potential changes in blade alignment following a fracture and adhesive repair prior to testing.
 
 ![Experimental Power Curves]({{ "/assets/images/blade_power_curves.png" | relative_url }}){: style="width:100%;"} <br>
-<p><em>Figure 2. Experimental power output as a function of rotational speed at various wind speeds compared with Blade 7</em></p> <br>
+<p><em>Figure 3. Experimental power output as a function of rotational speed at various wind speeds compared with Blade 7</em></p> <br>
 
 ## Personal Contribution and Engineering Takeaways
 
