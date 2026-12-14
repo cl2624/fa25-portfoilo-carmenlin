@@ -29,3 +29,15 @@ We conducted wind tunnel testing at three wind speeds, using LabVIEW to collect 
 ## Personal Contribution and Engineering Takeaways
 
 Throughout this project, I collaborated with my team on design development, engineering analysis, and experimental evaluation. One of the most valuable lessons came from an unexpected fracture at the blade root during assembly. Although the blade was successfully repaired and remained intact throughout testing, the failure reinforced the importance of accounting for stress concentrations and structural loads throughout a component's entire lifecycle, including manufacturing, assembly, and operation.
+
+## Team Members
+
+Carmen Lin, Lindsey McBride, Alexa Rosano, Yuxin Wang
+
+## Project Details
+
+**Course:** MAE 4272, Fall 2026  
+**Institution:** Cornell University  
+**Tools:** MATLAB, CAD Modeling, Airfoil Tools, LabVIEW, 3D Printing  
+**Systems Used:** Wind Tunnel, Pitot Tube, Torque Measurement System, Data Acquisition System  
+**Deliverables:** Optimized Wind Turbine Blade, Experimental Performance Analysis, and Final Technical Report  
